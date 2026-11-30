@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-background":"#1a1c1c","tertiary":"#000000","surface":"#f9f9f9","surface-muted":"#F9FAFB","primary":"#000000","surface-container-highest":"#e2e2e2","on-surface":"#1a1c1c","surface-container-high":"#e8e8e8","secondary-container":"#dce2f3","inverse-on-surface":"#f0f1f1","on-tertiary":"#ffffff","on-secondary-container":"#5e6572","on-secondary":"#ffffff","background":"#f9f9f9","primary-container":"#1c1b1b","surface-dim":"#dadada","secondary-fixed":"#dce2f3","inverse-primary":"#c9c6c5","secondary-fixed-dim":"#c0c7d6","surface-bright":"#f9f9f9","outline":"#747878","on-tertiary-fixed":"#1d1b1a","on-error-container":"#93000a","surface-container-low":"#f3f3f4","on-surface-variant":"#444748","border-subtle":"#E5E5E5","on-tertiary-container":"#868381","surface-tint":"#5f5e5e","on-tertiary-fixed-variant":"#484645","on-primary-fixed":"#1c1b1b","primary-fixed-dim":"#c9c6c5","on-primary-fixed-variant":"#474646","error":"#ba1a1a","tertiary-fixed":"#e6e1df","on-secondary-fixed-variant":"#404754","on-error":"#ffffff","inverse-surface":"#2f3131","primary-fixed":"#e5e2e1","surface-variant":"#e2e2e2","tertiary-fixed-dim":"#cac6c3","tertiary-container":"#1d1b1a","surface-hover":"#F3F4F6","error-container":"#ffdad6","on-primary":"#ffffff","surface-container-lowest":"#ffffff","secondary":"#585f6c","outline-variant":"#c4c7c7","on-primary-container":"#858383","on-secondary-fixed":"#151c27","surface-container":"#eeeeee"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-lg":"1.5rem","space-md":"1rem","space-xl":"2rem","space-sm":"0.5rem","space-xs":"0.25rem","margin":"1.5rem","gutter":"1rem"},"fontFamily":{"display-lg":["Inter"],"display-lg-mobile":["Inter"],"body-sm":["Inter"],"label-lg":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"label-sm":["Inter"],"label-md":["Inter"],"headline-sm":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"display-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.025em","fontWeight":"600"}],"display-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"0em","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface-container-lowest font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-border-subtle z-50 flex flex-col justify-between py-space-lg"><div class="flex flex-col"><div class="px-space-lg mb-space-xl flex items-center gap-space-sm"><span class="font-headline-md text-headline-md tracking-tight text-on-surface">Nerissa</span></div><nav class="flex flex-col gap-space-xs px-space-md" data-active-classes="bg-primary text-on-primary font-medium"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span>Overview</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="my-cases" href="#"><span class="material-symbols-outlined text-[20px]">gavel</span>My Cases</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="documents" href="#"><span class="material-symbols-outlined text-[20px]">description</span>Documents</a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg transition-colors bg-primary text-on-primary font-medium" data-path="research" href="#"><span class="material-symbols-outlined text-[20px]">search</span>Research</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="drafts" href="#"><span class="material-symbols-outlined text-[20px]">edit_note</span>Drafts</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="tasks" href="#"><span class="material-symbols-outlined text-[20px]">check_box</span>Tasks</a></nav></div><nav class="flex flex-col gap-space-xs px-space-md pt-space-md border-t border-border-subtle" data-active-classes="bg-primary text-on-primary font-medium"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span>Settings</a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-14 bg-surface-container-lowest border-b border-border-subtle z-40 flex items-center justify-end px-space-lg gap-space-md"><button class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><button class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></header><main class="relative pt-14 w-full px-space-lg bg-surface-container-lowest"><div class="flex flex-col w-full">
+<!-- Top Search Header -->
+<section class="w-full py-space-lg bg-surface-container-lowest">
+<div class="flex flex-col gap-space-md">
+<div class="relative flex items-center w-full bg-surface-muted rounded-lg px-space-md py-space-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-space-sm">search</span>
+<input aria-label="Legal research query" class="w-full bg-transparent font-body-md text-body-md text-on-surface focus:outline-none" id="research-search-input" type="text" value="Relevant judgments on principles of natural justice in administrative proceedings."/>
+<button class="ml-space-sm px-space-md py-space-xs rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-colors shrink-0" id="search-submit-btn" type="button">
+          Search
+        </button>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-on-surface-variant" id="result-count-label">
+            42 illustrative results · Sorted by Relevance
+          </span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-muted font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">info</span>
+            Illustrative Sample Data
+          </span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Sort:</span>
+<button class="px-space-sm py-space-xs rounded-lg bg-surface-muted font-label-md text-label-md text-on-surface hover:bg-surface-hover transition-colors inline-flex items-center gap-space-xs" type="button">
+            Relevance
+            <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Three-Column Workspace -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg pb-space-xl">
+<!-- 1. LEFT COLUMN: Research Filters -->
+<aside class="lg:col-span-3 flex flex-col gap-space-lg bg-surface-muted p-space-lg rounded-xl h-fit">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Filters</h2>
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface underline underline-offset-4 transition-colors" id="reset-filters-btn" type="button">
+          Reset filters
+        </button>
+</div>
+<!-- Filter Group: Court -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Court</h3>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input checked="" class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="Supreme Court of India" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Supreme Court of India</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">14</span>
+</label>
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input checked="" class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="High Court of Delhi" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">High Court of Delhi</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">12</span>
+</label>
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input checked="" class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="High Court of Bombay" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">High Court of Bombay</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">9</span>
+</label>
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="Central Administrative Tribunal" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Central Administrative Tribunal</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">7</span>
+</label>
+</div>
+</div>
+<!-- Filter Group: Jurisdiction -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Jurisdiction</h3>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input checked="" class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="Constitutional / Writ" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Constitutional / Writ</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">18</span>
+</label>
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input checked="" class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="Administrative Law" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Administrative Law</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">24</span>
+</label>
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="Service &amp; Disciplinary" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Service &amp; Disciplinary</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">11</span>
+</label>
+</div>
+</div>
+<!-- Filter Group: Date -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Date</h3>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="Last 2 Years" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Last 2 Years</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">8</span>
+</label>
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input checked="" class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="2020-2025" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">2020–2025</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">22</span>
+</label>
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="All Dates" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">All Dates</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">42</span>
+</label>
+</div>
+</div>
+<!-- Filter Group: Legal Topic -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Legal Topic</h3>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input checked="" class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="Audi Alteram Partem" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Audi Alteram Partem</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">28</span>
+</label>
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input checked="" class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="Reasoned Orders" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Reasoned Orders / Speaking Order</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">19</span>
+</label>
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="Rule Against Bias" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Rule Against Bias</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">11</span>
+</label>
+<label class="flex items-center justify-between py-space-xs cursor-pointer group">
+<span class="flex items-center gap-space-sm">
+<input class="filter-checkbox accent-primary w-4 h-4 rounded" data-filter="Show Cause Notice" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Show Cause Notice Compliance</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">15</span>
+</label>
+</div>
+</div>
+</aside>
+<!-- 2. CENTER COLUMN: Search Results -->
+<div class="lg:col-span-5 flex flex-col gap-space-md" id="results-container">
+<!-- Result Card 1 -->
+<article class="flex flex-col gap-space-md p-space-lg bg-surface-muted rounded-xl transition-colors hover:bg-surface-container-low">
+<div class="flex flex-wrap items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              R.K. Enterprises v. Union of India &amp; Ors. [Illustrative]
+            </h3>
+<p class="font-label-md text-label-md text-on-surface-variant">
+              High Court of Delhi · 14 Mar 2024 · Bench: Justice A.K. Sharma, Justice R. Menon
+            </p>
+</div>
+<span class="px-space-sm py-space-xs rounded bg-primary text-on-primary font-label-sm text-label-sm tabular-nums shrink-0">
+            2024 SCC OnLine Del 1482 (Illustrative)
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          “Where an administrative authority exercises quasi-judicial powers affecting civil rights, adherence to <strong class="font-semibold underline underline-offset-4">audi alteram partem</strong> is not an empty formality. The impugned blacklisting order, passed without furnishing the adverse inspection report or affording a personal hearing, is vitiated for breach of <strong class="font-semibold underline underline-offset-4">principles of natural justice</strong>.”
+        </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<button class="inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface hover:underline underline-offset-4" type="button">
+<span class="material-symbols-outlined text-[16px]">article</span>
+            View Full Judgment
+          </button>
+<button class="add-summary-btn inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-case="R.K. Enterprises v. Union of India &amp; Ors. [Illustrative]" data-citation="2024 SCC OnLine Del 1482 (Illustrative)" type="button">
+<span class="material-symbols-outlined text-[16px]">bookmark_add</span>
+<span>Add to Summary</span>
+</button>
+<button class="copy-citation-btn inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-citation="2024 SCC OnLine Del 1482 (Illustrative)" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Copy Citation</span>
+</button>
+</div>
+</article>
+<!-- Result Card 2 -->
+<article class="flex flex-col gap-space-md p-space-lg bg-surface-muted rounded-xl transition-colors hover:bg-surface-container-low">
+<div class="flex flex-wrap items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              State of Maharashtra v. Deshmukh Infra Pvt. Ltd. [Illustrative]
+            </h3>
+<p class="font-label-md text-label-md text-on-surface-variant">
+              Supreme Court of India · 09 Nov 2023 · Bench: Justice D.Y. Rao, Justice S.K. Iyer
+            </p>
+</div>
+<span class="px-space-sm py-space-xs rounded bg-primary text-on-primary font-label-sm text-label-sm tabular-nums shrink-0">
+            (2023) 4 SCC 219 (Illustrative)
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          “A <strong class="font-semibold underline underline-offset-4">speaking order</strong> recording cogent reasons is the indispensable link between the materials on record and the administrative conclusion. Cryptic rejection of a statutory representation without addressing pleaded grounds violates <strong class="font-semibold underline underline-offset-4">Article 14</strong>.”
+        </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<button class="inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface hover:underline underline-offset-4" type="button">
+<span class="material-symbols-outlined text-[16px]">article</span>
+            View Full Judgment
+          </button>
+<button class="add-summary-btn inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-case="State of Maharashtra v. Deshmukh Infra Pvt. Ltd. [Illustrative]" data-citation="(2023) 4 SCC 219 (Illustrative)" type="button">
+<span class="material-symbols-outlined text-[16px]">bookmark_add</span>
+<span>Add to Summary</span>
+</button>
+<button class="copy-citation-btn inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-citation="(2023) 4 SCC 219 (Illustrative)" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Copy Citation</span>
+</button>
+</div>
+</article>
+<!-- Result Card 3 -->
+<article class="flex flex-col gap-space-md p-space-lg bg-surface-muted rounded-xl transition-colors hover:bg-surface-container-low">
+<div class="flex flex-wrap items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              A.K. Verma v. Municipal Corporation of Delhi [Illustrative]
+            </h3>
+<p class="font-label-md text-label-md text-on-surface-variant">
+              High Court of Delhi · 22 Aug 2022 · Bench: Justice V.K. Malhotra
+            </p>
+</div>
+<span class="px-space-sm py-space-xs rounded bg-primary text-on-primary font-label-sm text-label-sm tabular-nums shrink-0">
+            2022 SCC OnLine Del 3891 (Illustrative)
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          “In disciplinary proceedings, the <strong class="font-semibold underline underline-offset-4">prejudice test</strong> requires the Court to examine whether non-supply of preliminary inquiry documents caused real, demonstrable prejudice to the delinquent officer’s defence, rather than applying natural justice as a rigid mechanical formula.”
+        </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<button class="inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface hover:underline underline-offset-4" type="button">
+<span class="material-symbols-outlined text-[16px]">article</span>
+            View Full Judgment
+          </button>
+<button class="add-summary-btn inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-case="A.K. Verma v. Municipal Corporation of Delhi [Illustrative]" data-citation="2022 SCC OnLine Del 3891 (Illustrative)" type="button">
+<span class="material-symbols-outlined text-[16px]">bookmark_add</span>
+<span>Add to Summary</span>
+</button>
+<button class="copy-citation-btn inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-citation="2022 SCC OnLine Del 3891 (Illustrative)" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Copy Citation</span>
+</button>
+</div>
+</article>
+<!-- Result Card 4 -->
+<article class="flex flex-col gap-space-md p-space-lg bg-surface-muted rounded-xl transition-colors hover:bg-surface-container-low">
+<div class="flex flex-wrap items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              Mehta &amp; Co. v. Commissioner of Customs [Illustrative]
+            </h3>
+<p class="font-label-md text-label-md text-on-surface-variant">
+              High Court of Bombay · 17 Jan 2021 · Bench: Justice N.R. Kulkarni, Justice P.B. Desai
+            </p>
+</div>
+<span class="px-space-sm py-space-xs rounded bg-primary text-on-primary font-label-sm text-label-sm tabular-nums shrink-0">
+            2021 SCC OnLine Bom 614 (Illustrative)
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          “A <strong class="font-semibold underline underline-offset-4">show cause notice</strong> must set out specific allegations and proposed penal consequences with clarity; adjudication travelling beyond the four corners of the notice violates <strong class="font-semibold underline underline-offset-4">natural justice</strong> and warrants interference under Article 226.”
+        </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<button class="inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface hover:underline underline-offset-4" type="button">
+<span class="material-symbols-outlined text-[16px]">article</span>
+            View Full Judgment
+          </button>
+<button class="add-summary-btn inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-case="Mehta &amp; Co. v. Commissioner of Customs [Illustrative]" data-citation="2021 SCC OnLine Bom 614 (Illustrative)" type="button">
+<span class="material-symbols-outlined text-[16px]">bookmark_add</span>
+<span>Add to Summary</span>
+</button>
+<button class="copy-citation-btn inline-flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-citation="2021 SCC OnLine Bom 614 (Illustrative)" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Copy Citation</span>
+</button>
+</div>
+</article>
+</div>
+<!-- 3. RIGHT COLUMN: Research Summary -->
+<aside class="lg:col-span-4 flex flex-col gap-space-lg bg-surface-muted p-space-lg rounded-xl h-fit">
+<div class="flex items-center justify-between gap-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Research Summary</h2>
+<button class="px-space-md py-space-xs rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-colors inline-flex items-center gap-space-xs shrink-0" id="export-research-btn" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+          Export Research
+        </button>
+</div>
+<!-- Section 1: Key Legal Principles -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">1. Key Legal Principles</h3>
+<ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface">
+<li class="flex items-start gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface mt-0.5">•</span>
+<span><strong class="font-semibold">Audi Alteram Partem:</strong> No person shall be condemned unheard; administrative actions with civil consequences require prior notice and a meaningful opportunity of hearing.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface mt-0.5">•</span>
+<span><strong class="font-semibold">Speaking Orders:</strong> Quasi-judicial and administrative authorities must record reasoned findings demonstrating application of mind to pleaded contentions.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface mt-0.5">•</span>
+<span><strong class="font-semibold">Prejudice Test:</strong> Procedural infractions invalidate an order only where demonstrable prejudice to the party’s defence is established, except in cases of total lack of notice.</span>
+</li>
+</ul>
+</div>
+<!-- Section 2: Relevant Authorities -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">2. Relevant Authorities</h3>
+<div class="flex flex-col gap-space-sm" id="pinned-authorities-list">
+<div class="p-space-sm rounded-lg bg-surface-container-lowest flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface">R.K. Enterprises v. Union of India &amp; Ors. [Illustrative]</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">2024 SCC OnLine Del 1482 (Illustrative)</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-lowest flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface">State of Maharashtra v. Deshmukh Infra Pvt. Ltd. [Illustrative]</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">(2023) 4 SCC 219 (Illustrative)</span>
+</div>
+</div>
+</div>
+<!-- Section 3: Source References -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-wider">3. Source References</h3>
+<div class="flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-space-xs rounded bg-surface-container-lowest font-label-sm text-label-sm text-on-surface">
+            Constitution of India, Art. 14
+          </span>
+<span class="px-space-sm py-space-xs rounded bg-surface-container-lowest font-label-sm text-label-sm text-on-surface">
+            Constitution of India, Art. 226
+          </span>
+<span class="px-space-sm py-space-xs rounded bg-surface-container-lowest font-label-sm text-label-sm text-on-surface">
+            Administrative Tribunals Act, 1985 (S. 22)
+          </span>
+</div>
+</div>
+</aside>
+</section>
+</div>
+<script>
+  (function () {
+    const resetBtn = document.getElementById('reset-filters-btn');
+    const checkboxes = document.querySelectorAll('.filter-checkbox');
+    const copyBtns = document.querySelectorAll('.copy-citation-btn');
+    const addSummaryBtns = document.querySelectorAll('.add-summary-btn');
+    const pinnedList = document.getElementById('pinned-authorities-list');
+    const exportBtn = document.getElementById('export-research-btn');
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        checkboxes.forEach((cb) => {
+          cb.checked = false;
+        });
+      });
+    }
+
+    copyBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const citation = btn.getAttribute('data-citation');
+        if (navigator.clipboard && citation) {
+          navigator.clipboard.writeText(citation).catch(() => {});
+        }
+        const label = btn.querySelector('span:last-child');
+        if (label) {
+          const original = label.textContent;
+          label.textContent = 'Copied';
+          setTimeout(() => {
+            label.textContent = original;
+          }, 1500);
+        }
+      });
+    });
+
+    addSummaryBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const caseName = btn.getAttribute('data-case');
+        const citation = btn.getAttribute('data-citation');
+        const label = btn.querySelector('span:last-child');
+        if (!pinnedList || !caseName || !citation) return;
+
+        const exists = Array.from(pinnedList.children).some((el) =>
+          el.textContent.includes(citation)
+        );
+        if (!exists) {
+          const item = document.createElement('div');
+          item.className = 'p-space-sm rounded-lg bg-surface-container-lowest flex flex-col gap-space-xs';
+          item.innerHTML = `<span class="font-label-md text-label-md text-on-surface">${caseName}</span><span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">${citation}</span>`;
+          pinnedList.appendChild(item);
+        }
+        if (label) {
+          label.textContent = 'Added';
+        }
+      });
+    });
+
+    if (exportBtn) {
+      exportBtn.addEventListener('click', () => {
+        const originalHTML = exportBtn.innerHTML;
+        exportBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]">check</span> Exported';
+        setTimeout(() => {
+          exportBtn.innerHTML = originalHTML;
+        }, 1800);
+      });
+    }
+  })();
+</script></main></div></body></html>

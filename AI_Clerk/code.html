@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>Nerissa — AI Clerk Case Organization</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-background":"#1a1c1c","tertiary":"#000000","surface":"#f9f9f9","surface-muted":"#F9FAFB","primary":"#000000","surface-container-highest":"#e2e2e2","on-surface":"#1a1c1c","surface-container-high":"#e8e8e8","secondary-container":"#dce2f3","inverse-on-surface":"#f0f1f1","on-tertiary":"#ffffff","on-secondary-container":"#5e6572","on-secondary":"#ffffff","background":"#f9f9f9","primary-container":"#1c1b1b","surface-dim":"#dadada","secondary-fixed":"#dce2f3","inverse-primary":"#c9c6c5","secondary-fixed-dim":"#c0c7d6","surface-bright":"#f9f9f9","outline":"#747878","on-tertiary-fixed":"#1d1b1a","on-error-container":"#93000a","surface-container-low":"#f3f3f4","on-surface-variant":"#444748","border-subtle":"#E5E5E5","on-tertiary-container":"#868381","surface-tint":"#5f5e5e","on-tertiary-fixed-variant":"#484645","on-primary-fixed":"#1c1b1b","primary-fixed-dim":"#c9c6c5","on-primary-fixed-variant":"#474646","error":"#ba1a1a","tertiary-fixed":"#e6e1df","on-secondary-fixed-variant":"#404754","on-error":"#ffffff","inverse-surface":"#2f3131","primary-fixed":"#e5e2e1","surface-variant":"#e2e2e2","tertiary-fixed-dim":"#cac6c3","tertiary-container":"#1d1b1a","surface-hover":"#F3F4F6","error-container":"#ffdad6","on-primary":"#ffffff","surface-container-lowest":"#ffffff","secondary":"#585f6c","outline-variant":"#c4c7c7","on-primary-container":"#858383","on-secondary-fixed":"#151c27","surface-container":"#eeeeee"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-lg":"1.5rem","space-md":"1rem","space-xl":"2rem","space-sm":"0.5rem","space-xs":"0.25rem","margin":"1.5rem","gutter":"1rem"},"fontFamily":{"display-lg":["Inter"],"display-lg-mobile":["Inter"],"body-sm":["Inter"],"label-lg":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"label-sm":["Inter"],"label-md":["Inter"],"headline-sm":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"display-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.025em","fontWeight":"600"}],"display-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"0em","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface-container-lowest font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-border-subtle z-50 flex flex-col justify-between py-space-lg"><div class="flex flex-col"><div class="px-space-lg mb-space-xl flex items-center gap-space-sm"><span class="font-headline-md text-headline-md tracking-tight text-on-surface">Nerissa</span></div><nav class="flex flex-col gap-space-xs px-space-md" data-active-classes="bg-primary text-on-primary font-medium"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span>Overview</a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg transition-colors bg-primary text-on-primary font-medium" data-path="my-cases" href="#"><span class="material-symbols-outlined text-[20px]">gavel</span>My Cases</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="documents" href="#"><span class="material-symbols-outlined text-[20px]">description</span>Documents</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="research" href="#"><span class="material-symbols-outlined text-[20px]">search</span>Research</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="drafts" href="#"><span class="material-symbols-outlined text-[20px]">edit_note</span>Drafts</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="tasks" href="#"><span class="material-symbols-outlined text-[20px]">check_box</span>Tasks</a></nav></div><nav class="flex flex-col gap-space-xs px-space-md pt-space-md border-t border-border-subtle" data-active-classes="bg-primary text-on-primary font-medium"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span>Settings</a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-14 bg-surface-container-lowest border-b border-border-subtle z-40 flex items-center justify-end px-space-lg gap-space-md"><button class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><button class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-hover hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="relative"><button class="inline-flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg border border-border-subtle bg-surface-container-lowest hover:bg-surface-hover transition-colors" id="profileMenuBtn" type="button"><span class="w-7 h-7 rounded bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md">AS</span><span class="font-label-lg text-label-lg text-on-surface hidden sm:inline">Adv. A. Singhania</span><span class="material-symbols-outlined text-[18px] text-on-surface-variant">expand_more</span></button><div class="hidden absolute right-0 mt-space-xs w-48 bg-surface-container-lowest border border-border-subtle rounded-lg py-space-xs z-30 shadow-sm" id="profileDropdown"><a class="block px-space-md py-space-xs font-body-sm text-body-sm text-on-surface hover:bg-surface-hover" href="#">Chamber Profile</a><a class="block px-space-md py-space-xs font-body-sm text-body-sm text-on-surface hover:bg-surface-hover" href="#">Bar Council ID</a><div class="my-space-xs border-t border-border-subtle"></div><a class="block px-space-md py-space-xs font-body-sm text-body-sm text-on-surface-variant hover:bg-surface-hover hover:text-on-surface" href="#">Sign out</a></div></div></header><main class="relative pt-14 w-full px-space-lg bg-surface-container-lowest"><div class="flex flex-col w-full">
+<!-- Top Sub-Header / Matter Breadcrumb & Action Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-md py-space-md border-b border-border-subtle bg-surface-container-lowest">
+<div class="flex flex-wrap items-center gap-space-sm min-w-0">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<a class="hover:text-on-surface transition-colors" href="#">My Cases</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface truncate">
+          Writ Petition (C) 142/2026 — Sharma vs. State of Maharashtra
+        </h1>
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-hover border border-border-subtle font-label-sm text-label-sm text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+          Hearing Pending · Active
+        </span>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-border-subtle bg-surface-container-lowest hover:bg-surface-hover text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">upload_file</span>
+          Upload Document
+        </button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-border-subtle bg-surface-container-lowest hover:bg-surface-hover text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">document_scanner</span>
+          Auto-Index File
+        </button>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+          Export Case Bundle
+        </button>
+</div>
+</div>
+<!-- Matter Context Strip / Key Metadata Bento -->
+<section class="py-space-md border-b border-border-subtle bg-surface-container-lowest">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="bg-surface-muted border border-border-subtle rounded-lg p-space-md flex flex-col justify-between gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Petitioner / Client</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">person</span>
+</div>
+<div class="font-label-lg text-label-lg text-on-surface font-semibold truncate mt-1">Rajeshwar Kulkarni</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Jt. Secy, Dept of Urban Dev</span>
+</div>
+<div class="bg-surface-muted border border-border-subtle rounded-lg p-space-md flex flex-col justify-between gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Next Listing</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">event</span>
+</div>
+<div class="font-label-lg text-label-lg text-on-surface font-semibold truncate mt-1">Tomorrow, 25 Mar 2026</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Item No. 12 · Court No. 4</span>
+</div>
+<div class="bg-surface-muted border border-border-subtle rounded-lg p-space-md flex flex-col justify-between gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Court / Bench</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">account_balance</span>
+</div>
+<div class="font-label-lg text-label-lg text-on-surface font-semibold truncate mt-1">High Court of Delhi</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Hon'ble Division Bench</span>
+</div>
+<div class="bg-surface-muted border border-border-subtle rounded-lg p-space-md flex flex-col justify-between gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Docket Status</span>
+<span class="font-mono text-label-sm text-label-sm text-on-surface-variant">DLHC01-004291-2026</span>
+</div>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="px-space-sm py-0.5 rounded bg-primary text-on-primary font-label-sm text-label-sm">Bench-Ready</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">28 Files / 114 Pages</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">42 Cross-Statutory Notes</span>
+</div>
+</div>
+</section>
+<!-- Main Content Area: Document Repository + AI Clerk Assistant Panel -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg py-space-lg pb-space-xl">
+<!-- Center / Main Column: Document Repository (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<!-- Filter Tabs Bar -->
+<div class="flex items-center justify-between border-b border-border-subtle pb-space-xs gap-space-sm overflow-x-auto">
+<div class="flex items-center gap-space-xs shrink-0" id="category-tabs">
+<button class="px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md transition-colors" type="button">All Documents (28)</button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-hover font-label-md text-label-md transition-colors" type="button">Pleadings (6)</button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-hover font-label-md text-label-md transition-colors" type="button">Orders (4)</button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-hover font-label-md text-label-md transition-colors" type="button">Evidence (11)</button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-hover font-label-md text-label-md transition-colors" type="button">Correspondence (4)</button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-hover font-label-md text-label-md transition-colors" type="button">Research (3)</button>
+</div>
+</div>
+<!-- In-repository Search & Utilities Bar -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm bg-surface-muted p-space-sm border border-border-subtle rounded-lg">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-[16px] text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-lowest border border-border-subtle rounded-lg pl-8 pr-space-sm py-1.5 text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:border-primary" placeholder="Filter documents by title, keyword or OCR tag..." type="text"/>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<label class="flex items-center gap-1.5 text-label-sm font-label-sm text-on-surface-variant cursor-pointer px-space-xs">
+<input class="accent-primary w-3.5 h-3.5 rounded" type="checkbox"/>
+<span>Select All</span>
+</label>
+<div class="h-4 w-px bg-border-subtle"></div>
+<button class="inline-flex items-center gap-1 px-space-sm py-1.5 border border-border-subtle bg-surface-container-lowest hover:bg-surface-hover rounded-lg text-label-sm font-label-sm text-on-surface transition-colors" type="button">
+<span>Sort: Filing Date</span>
+<span class="material-symbols-outlined text-[14px]">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Grouped Repository Sections -->
+<div class="flex flex-col gap-space-md">
+<!-- Section 1: Pleadings -->
+<div class="bg-surface-container-lowest border border-border-subtle rounded-lg overflow-hidden flex flex-col">
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-muted border-b border-border-subtle">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface">description</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Pleadings</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(3 items)</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Main Paperbook Vol. I</span>
+</div>
+<div class="divide-y divide-border-subtle">
+<!-- Pleading Item 1 -->
+<div class="flex items-center justify-between p-space-md hover:bg-surface-hover transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 pr-space-md">
+<input class="mt-1 accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg font-medium text-on-surface truncate hover:underline cursor-pointer">Writ_Petition_Original_WP_142_2026.pdf</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-hover border border-border-subtle font-mono text-[11px] text-on-surface-variant">Ver 1.0</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-hover border border-border-subtle font-mono text-[11px] text-on-surface">OCR Indexed</span>
+</div>
+<div class="flex items-center gap-space-md mt-1 font-body-sm text-body-sm text-on-surface-variant flex-wrap">
+<span>42 pages</span>
+<span>·</span>
+<span>Filed: 12 Jan 2026</span>
+<span>·</span>
+<span>Ref: Para 1–118</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">View</button>
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">Citations (14)</button>
+<button class="p-1 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-muted" title="More options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Pleading Item 2 -->
+<div class="flex items-center justify-between p-space-md hover:bg-surface-hover transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 pr-space-md">
+<input class="mt-1 accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg font-medium text-on-surface truncate hover:underline cursor-pointer">Counter_Affidavit_Resp_1_Final.pdf</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-hover border border-border-subtle font-mono text-[11px] text-on-surface-variant">Ver 3.2</span>
+<span class="px-1.5 py-0.5 rounded bg-primary text-on-primary font-mono text-[11px]">Digitally Signed</span>
+</div>
+<div class="flex items-center gap-space-md mt-1 font-body-sm text-body-sm text-on-surface-variant flex-wrap">
+<span>18 pages</span>
+<span>·</span>
+<span>Filed: 18 Feb 2026</span>
+<span>·</span>
+<span>Respondent Dept.</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">View</button>
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">Citations (6)</button>
+<button class="p-1 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-muted" title="More options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Pleading Item 3 -->
+<div class="flex items-center justify-between p-space-md hover:bg-surface-hover transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 pr-space-md">
+<input class="mt-1 accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg font-medium text-on-surface truncate hover:underline cursor-pointer">Rejoinder_Affidavit_Draft_v2.docx</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-hover border border-border-subtle font-mono text-[11px] text-on-surface">Review Ready</span>
+</div>
+<div class="flex items-center gap-space-md mt-1 font-body-sm text-body-sm text-on-surface-variant flex-wrap">
+<span>9 pages</span>
+<span>·</span>
+<span>Updated: 22 Mar 2026</span>
+<span>·</span>
+<span>Internal Draft</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">Edit</button>
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">Diff</button>
+<button class="p-1 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-muted" title="More options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Orders & Proceedings -->
+<div class="bg-surface-container-lowest border border-border-subtle rounded-lg overflow-hidden flex flex-col">
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-muted border-b border-border-subtle">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface">gavel</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Orders &amp; Record of Proceedings</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(2 items)</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Judicial Directives</span>
+</div>
+<div class="divide-y divide-border-subtle">
+<!-- Order Item 1 -->
+<div class="flex items-center justify-between p-space-md hover:bg-surface-hover transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 pr-space-md">
+<input class="mt-1 accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg font-medium text-on-surface truncate hover:underline cursor-pointer">Order_Notice_Issuance_18_Jan_2026.pdf</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-hover border border-border-subtle font-mono text-[11px] text-on-surface">Court Order</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-hover border border-border-subtle font-mono text-[11px] text-on-surface-variant">Notice Returnable: 04 Feb 2026</span>
+</div>
+<div class="flex items-center gap-space-md mt-1 font-body-sm text-body-sm text-on-surface-variant flex-wrap">
+<span>3 pages</span>
+<span>·</span>
+<span>Coram: Hon'ble Division Bench</span>
+<span>·</span>
+<span>Compliance: Complete</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">View Order</button>
+<button class="p-1 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-muted" title="More options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Order Item 2 -->
+<div class="flex items-center justify-between p-space-md hover:bg-surface-hover transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 pr-space-md">
+<input class="mt-1 accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg font-medium text-on-surface truncate hover:underline cursor-pointer">Interim_Stay_Application_Order_04_Feb_2026.pdf</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-hover border border-border-subtle font-mono text-[11px] text-on-surface">Directives Extracted</span>
+</div>
+<div class="flex items-center gap-space-md mt-1 font-body-sm text-body-sm text-on-surface-variant flex-wrap">
+<span>5 pages</span>
+<span>·</span>
+<span>Status Quo Ordered</span>
+<span>·</span>
+<span>Ref: Para 8 Compliance</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">View Order</button>
+<button class="p-1 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-muted" title="More options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Evidence & Annexures -->
+<div class="bg-surface-container-lowest border border-border-subtle rounded-lg overflow-hidden flex flex-col">
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-muted border-b border-border-subtle">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface">attach_file</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Evidence &amp; Annexures</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(3 items shown of 11)</span>
+</div>
+<button class="font-label-sm text-label-sm text-on-surface underline underline-offset-4 hover:text-on-surface-variant transition-colors" type="button">View All (11)</button>
+</div>
+<div class="divide-y divide-border-subtle">
+<!-- Annexure Item 1 -->
+<div class="flex items-center justify-between p-space-md hover:bg-surface-hover transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 pr-space-md">
+<input class="mt-1 accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg font-medium text-on-surface truncate hover:underline cursor-pointer">Annexure_A1_Impugned_Notice_14_11_2025.pdf</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-hover border border-border-subtle font-mono text-[11px] text-on-surface">Verified Timestamp</span>
+</div>
+<div class="flex items-center gap-space-md mt-1 font-body-sm text-body-sm text-on-surface-variant flex-wrap">
+<span>4 pages</span>
+<span>·</span>
+<span>Cited in Para 3 of WP</span>
+<span>·</span>
+<span>Municipal Notice #84/B</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">View</button>
+<button class="p-1 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-muted" title="More options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Annexure Item 2 -->
+<div class="flex items-center justify-between p-space-md hover:bg-surface-hover transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 pr-space-md">
+<input class="mt-1 accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg font-medium text-on-surface truncate hover:underline cursor-pointer">Annexure_A2_Site_Inspection_Report.pdf</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-hover border border-border-subtle font-mono text-[11px] text-on-surface">High-Res Scanned</span>
+</div>
+<div class="flex items-center gap-space-md mt-1 font-body-sm text-body-sm text-on-surface-variant flex-wrap">
+<span>22 pages</span>
+<span>·</span>
+<span>Field Surveyor Maps Included</span>
+<span>·</span>
+<span>14.8 MB</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">View</button>
+<button class="p-1 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-muted" title="More options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Annexure Item 3 -->
+<div class="flex items-center justify-between p-space-md hover:bg-surface-hover transition-colors">
+<div class="flex items-start gap-space-sm min-w-0 pr-space-md">
+<input class="mt-1 accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg font-medium text-on-surface truncate hover:underline cursor-pointer">Vakalatnama_Advocate_Record.pdf</span>
+<span class="px-1.5 py-0.5 rounded bg-primary text-on-primary font-mono text-[11px]">Executed &amp; Stamped</span>
+</div>
+<div class="flex items-center gap-space-md mt-1 font-body-sm text-body-sm text-on-surface-variant flex-wrap">
+<span>2 pages</span>
+<span>·</span>
+<span>Welfare Stamp Affixed</span>
+<span>·</span>
+<span>Court Fee Paid</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<button class="px-2.5 py-1 text-label-sm font-label-sm border border-border-subtle rounded-lg hover:bg-surface-muted text-on-surface transition-colors" type="button">View</button>
+<button class="p-1 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-muted" title="More options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 4 & 5 Bento Row: Correspondence & Research -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Section 4: Correspondence -->
+<div class="bg-surface-container-lowest border border-border-subtle rounded-lg overflow-hidden flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-muted border-b border-border-subtle">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-on-surface">mail</span>
+<h3 class="font-label-md text-label-md text-on-surface font-semibold">Section 4: Correspondence</h3>
+</div>
+<span class="font-mono text-label-sm text-label-sm text-on-surface-variant">4 files</span>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-medium hover:underline cursor-pointer">Section_80_CPC_Statutory_Notice_Copy.pdf</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">6 pages · Postal Tracking Slip Attached · Served 02 Dec 2025</span>
+</div>
+</div>
+<div class="px-space-md py-space-sm border-t border-border-subtle flex items-center justify-between bg-surface-muted">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ack. Received from Tehsildar</span>
+<button class="font-label-sm text-label-sm text-on-surface hover:underline" type="button">Open file →</button>
+</div>
+</div>
+<!-- Section 5: Research & Briefs -->
+<div class="bg-surface-container-lowest border border-border-subtle rounded-lg overflow-hidden flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-muted border-b border-border-subtle">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-on-surface">menu_book</span>
+<h3 class="font-label-md text-label-md text-on-surface font-semibold">Section 5: Research &amp; Briefs</h3>
+</div>
+<span class="font-mono text-label-sm text-label-sm text-on-surface-variant">3 files</span>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-medium hover:underline cursor-pointer">SCC_Precedent_Maneka_Gandhi_1978.pdf</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">34 pages · 4 Key Citations Bookmarked</span>
+</div>
+</div>
+<div class="px-space-md py-space-sm border-t border-border-subtle flex items-center justify-between bg-surface-muted">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Comparative MRTP Sec 48 Note</span>
+<button class="font-label-sm text-label-sm text-on-surface hover:underline" type="button">Open file →</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: AI Clerk Assistant / Activity (4 cols) -->
+<aside class="lg:col-span-4 flex flex-col bg-surface-container-lowest border border-border-subtle rounded-lg overflow-hidden sticky top-20 h-fit">
+<!-- Panel Header -->
+<div class="p-space-md border-b border-border-subtle flex items-center justify-between bg-surface-muted">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-on-surface">smart_toy</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">AI Clerk Assistant</h2>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-hover border border-border-subtle font-label-sm text-label-sm text-on-surface font-mono">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+            Syncing
+          </span>
+<span class="px-1.5 py-0.5 rounded bg-surface-hover border border-border-subtle font-label-sm text-label-sm text-on-surface-variant">v2.4</span>
+</div>
+</div>
+<div class="flex flex-col divide-y divide-border-subtle">
+<!-- 1. Docket Health & Metrics -->
+<div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">1. Docket Health &amp; Integrity</span>
+<span class="font-label-sm text-label-sm text-on-surface">100% Ready</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="flex flex-col p-2.5 rounded-lg border border-border-subtle bg-surface-muted">
+<span class="text-[11px] font-label-sm text-on-surface-variant uppercase">Index Integrity</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-0.5">28 / 28</span>
+<span class="text-[11px] text-on-surface-variant">Full OCR Coverage</span>
+</div>
+<div class="flex flex-col p-2.5 rounded-lg border border-border-subtle bg-surface-muted">
+<span class="text-[11px] font-label-sm text-on-surface-variant uppercase">Cross Citations</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-0.5">42 Valid</span>
+<span class="text-[11px] text-on-surface-variant">0 Dead References</span>
+</div>
+<div class="flex flex-col p-2.5 rounded-lg border border-border-subtle bg-surface-muted">
+<span class="text-[11px] font-label-sm text-on-surface-variant uppercase">Annexure Audit</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-0.5">0 Missing</span>
+<span class="text-[11px] text-on-surface-variant">All A1–A11 Verified</span>
+</div>
+<div class="flex flex-col p-2.5 rounded-lg border border-border-subtle bg-surface-muted">
+<span class="text-[11px] font-label-sm text-on-surface-variant uppercase">Bundle Status</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-0.5">Bench-Ready</span>
+<span class="text-[11px] text-on-surface-variant">Item 12 Ready</span>
+</div>
+</div>
+</div>
+<!-- 2. Recent Clerk Activity Log -->
+<div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">2. Recent Clerk Activity</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Live</span>
+</div>
+<div class="flex flex-col gap-space-sm max-h-[380px] overflow-y-auto pr-1">
+<!-- Activity Item 1 -->
+<div class="p-space-sm rounded-lg border border-border-subtle bg-surface-container-lowest flex flex-col gap-1">
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<div class="flex items-center gap-1.5 font-medium text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-on-surface">auto_stories</span>
+<span>Auto-Indexed Annexures</span>
+</div>
+<span class="font-mono text-[11px] text-on-surface-variant">09:42 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Indexed 4 new annexures with verified stamp dates into Section 3.
+            </p>
+</div>
+<!-- Activity Item 2 -->
+<div class="p-space-sm rounded-lg border border-border-subtle bg-surface-container-lowest flex flex-col gap-1">
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<div class="flex items-center gap-1.5 font-medium text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-on-surface">task_alt</span>
+<span>Extracted Mandates</span>
+</div>
+<span class="font-mono text-[11px] text-on-surface-variant">09:15 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Parsed Order dated 04 Feb 2026 — Section 80 CPC reply requirement flagged for upcoming arguments.
+            </p>
+</div>
+<!-- Activity Item 3 -->
+<div class="p-space-sm rounded-lg border border-border-subtle bg-surface-container-lowest flex flex-col gap-1">
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<div class="flex items-center gap-1.5 font-medium text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-on-surface">document_scanner</span>
+<span>Handwriting OCR Done</span>
+</div>
+<span class="font-mono text-[11px] text-on-surface-variant">Yesterday</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Scanned Annexure A2 (22 pages). Converted survey officer notes to searchable legal text (98.4% score).
+            </p>
+</div>
+<!-- Activity Item 4 -->
+<div class="p-space-sm rounded-lg border border-border-subtle bg-surface-container-lowest flex flex-col gap-1">
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<div class="flex items-center gap-1.5 font-medium text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-on-surface">verified</span>
+<span>Docket Citations Validated</span>
+</div>
+<span class="font-mono text-[11px] text-on-surface-variant">22 Mar</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Cross-referenced SCC Online citations. All cited rulings confirmed active and un-overruled.
+            </p>
+</div>
+</div>
+</div>
+<!-- 3. Instruct AI Clerk Query Box -->
+<div class="p-space-md flex flex-col gap-space-sm bg-surface-muted">
+<form class="flex flex-col gap-space-xs" onsubmit="event.preventDefault();">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant" for="clerk-query">
+              3. Instruct AI Clerk
+            </label>
+<span class="font-mono text-[11px] text-on-surface-variant">Press Return ↵</span>
+</div>
+<textarea class="w-full bg-surface-container-lowest border border-border-subtle rounded-lg p-space-sm font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:border-primary resize-none" id="clerk-query" placeholder="e.g. Find all mentions of Section 48 MRTP Act across all filings..." rows="2"></textarea>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1 text-[11px] text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+<span>Docket: WP 142/2026</span>
+</div>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 bg-primary hover:bg-primary-container text-on-primary rounded-lg text-label-sm font-label-sm transition-colors" type="submit">
+<span>Execute</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<script>
+  (function () {
+    const btn = document.getElementById('profileMenuBtn');
+    const menu = document.getElementById('profileDropdown');
+    if (btn && menu) {
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        menu.classList.toggle('hidden');
+      });
+      document.addEventListener('click', function () {
+        if (!menu.classList.contains('hidden')) {
+          menu.classList.add('hidden');
+        }
+      });
+    }
+
+    const tabs = document.querySelectorAll('#category-tabs button');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => {
+          t.className = 'px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-hover font-label-md text-label-md transition-colors';
+        });
+        tab.className = 'px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md transition-colors';
+      });
+    });
+  })();
+</script></main></div></body></html>

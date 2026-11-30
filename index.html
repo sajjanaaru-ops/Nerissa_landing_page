@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nerissa — Your practice. Your AI workforce.</title>
+  <meta name="description" content="Nerissa is an AI operating system and coordinated AI workforce built for advocates. Case management, document organization, legal drafting, research with citations, and document intelligence." />
+  <meta name="theme-color" content="#111111" />
+  <meta property="og:title" content="Nerissa — Your practice. Your AI workforce." />
+  <meta property="og:description" content="An operating system built for advocates. Coordinate specialized AI agents for case organization, drafting, legal research, and document intelligence." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Site Header / Navigation -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="wordmark" aria-label="Nerissa home">Nerissa</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#platform" class="site-nav__link">Platform</a>
+        <a href="#workforce" class="site-nav__link">Workforce</a>
+        <a href="#workflow" class="site-nav__link">Workflow</a>
+        <a href="#waitlist" class="site-nav__link">Early Access</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a href="#waitlist" class="btn btn--primary btn--sm">Join the Waitlist</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Mobile navigation" class="mobile-menu__nav">
+        <a href="#platform" class="mobile-menu__link">Platform</a>
+        <a href="#workforce" class="mobile-menu__link">Workforce</a>
+        <a href="#workflow" class="mobile-menu__link">Workflow</a>
+        <a href="#waitlist" class="mobile-menu__link">Early Access</a>
+        <a href="#waitlist" class="btn btn--primary btn--full">Join the Waitlist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- SECTION 1 — HERO -->
+    <section id="top" class="hero">
+      <div class="container hero__header">
+        <h1 class="hero__title">Your practice. Your AI workforce.</h1>
+        <p class="hero__subtitle">One desktop workspace for cases, legal research, drafting and document intelligence—coordinated by AI, guided by you.</p>
+        <div class="hero__ctas">
+          <a href="#waitlist" class="btn btn--primary">Join the Waitlist</a>
+          <a href="#workforce" class="btn btn--outline">Explore Platform</a>
+        </div>
+        <ul class="hero__capabilities" aria-label="What Nerissa brings together">
+          <li>Case management</li>
+          <li>Legal research</li>
+          <li>AI drafting</li>
+          <li>Document intelligence</li>
+        </ul>
+      </div>
+
+      <!-- Central Product Showcase: Main Nerissa Dashboard (Stitch Export) -->
+      <div id="platform" class="container hero__showcase">
+        <div class="app-frame" role="region" aria-label="Nerissa Main Dashboard Interface">
+          <div class="app-shell">
+            <!-- Stitch Sidebar -->
+            <aside class="app-sidebar" aria-label="Dashboard navigation">
+              <div>
+                <div class="app-sidebar__brand">Nerissa</div>
+                <div class="app-sidebar__nav">
+                  <button type="button" class="app-nav-item is-active" data-dashboard-tab="overview">
+                    <span class="material-symbols-outlined" aria-hidden="true">dashboard</span>
+                    <span>Overview</span>
+                  </button>
+                  <button type="button" class="app-nav-item" data-dashboard-tab="cases">
+                    <span class="material-symbols-outlined" aria-hidden="true">gavel</span>
+                    <span>My Cases</span>
+                  </button>
+                  <button type="button" class="app-nav-item" data-dashboard-tab="documents">
+                    <span class="material-symbols-outlined" aria-hidden="true">description</span>
+                    <span>Documents</span>
+                  </button>
+                  <button type="button" class="app-nav-item" data-dashboard-tab="research">
+                    <span class="material-symbols-outlined" aria-hidden="true">search</span>
+                    <span>Research</span>
+                  </button>
+                  <button type="button" class="app-nav-item" data-dashboard-tab="drafts">
+                    <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>
+                    <span>Drafts</span>
+                  </button>
+                  <button type="button" class="app-nav-item" data-dashboard-tab="tasks">
+                    <span class="material-symbols-outlined" aria-hidden="true">check_box</span>
+                    <span>Tasks</span>
+                  </button>
+                </div>
+              </div>
+              <div class="app-sidebar__footer">
+                <span class="app-nav-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">settings</span>
+                  <span>Settings</span>
+                </span>
+              </div>
+            </aside>
+
+            <!-- Stitch Main Area -->
+            <div class="app-main">
+              <div class="app-topbar">
+                <div class="app-topbar__mobile-brand">Nerissa</div>
+                <div class="app-topbar__right">
+                  <span class="app-icon-btn" aria-hidden="true">
+                    <span class="material-symbols-outlined">search</span>
+                  </span>
+                  <span class="app-icon-btn" aria-hidden="true">
+                    <span class="material-symbols-outlined">notifications</span>
+                  </span>
+                  <span class="app-avatar" aria-hidden="true">
+                    <span class="material-symbols-outlined">person</span>
+                  </span>
+                </div>
+              </div>
+
+              <div class="app-content">
+                <!-- Greeting Header -->
+                <div class="dash-header">
+                  <div>
+                    <h2 class="dash-header__title">Good morning, Advocate.</h2>
+                    <p class="dash-header__meta">Tuesday, 24 March 2026 · New Delhi Chambers</p>
+                  </div>
+                  <div class="dash-header__actions">
+                    <span class="ui-btn ui-btn--outline">
+                      <span class="material-symbols-outlined" aria-hidden="true">add</span>
+                      New Filing
+                    </span>
+                    <span class="ui-profile-chip">
+                      <span class="ui-profile-chip__badge">AS</span>
+                      <span class="ui-profile-chip__name">Adv. A. Singhania</span>
+                      <span class="material-symbols-outlined" aria-hidden="true">expand_more</span>
+                    </span>
+                  </div>
+                </div>
+
+                <!-- 3 KPI Cards -->
+                <div class="dash-kpis">
+                  <div class="kpi-card">
+                    <div class="kpi-card__top">
+                      <span class="kpi-card__label">Active Cases</span>
+                      <span class="material-symbols-outlined" aria-hidden="true">gavel</span>
+                    </div>
+                    <div class="kpi-card__bottom">
+                      <span class="kpi-card__value">24</span>
+                      <span class="kpi-card__sub">Across 4 Courts</span>
+                    </div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-card__top">
+                      <span class="kpi-card__label">Upcoming Hearings</span>
+                      <span class="material-symbols-outlined" aria-hidden="true">event</span>
+                    </div>
+                    <div class="kpi-card__bottom">
+                      <span class="kpi-card__value">06</span>
+                      <span class="kpi-card__sub">Next: Tomorrow, 10:30 AM</span>
+                    </div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-card__top">
+                      <span class="kpi-card__label">Pending Tasks</span>
+                      <span class="material-symbols-outlined" aria-hidden="true">check_box</span>
+                    </div>
+                    <div class="kpi-card__bottom">
+                      <span class="kpi-card__value">12</span>
+                      <span class="kpi-card__sub">4 High Priority Filings</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- My Cases + Upcoming Hearings -->
+                <div class="dash-grid-primary">
+                  <div class="ui-panel">
+                    <div class="ui-panel__header">
+                      <h3 class="ui-panel__title">My Cases</h3>
+                      <span class="ui-panel__action">View all cases →</span>
+                    </div>
+                    <div class="ui-table-wrap">
+                      <table class="ui-table">
+                        <thead>
+                          <tr>
+                            <th scope="col">Case</th>
+                            <th scope="col">Client</th>
+                            <th scope="col">Next Hearing</th>
+                            <th scope="col">Status</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>
+                              <div class="ui-table__main">Writ Petition (C) 142/2026</div>
+                              <div class="ui-table__sub">Sharma vs. State of Maharashtra</div>
+                            </td>
+                            <td>R.K. Sharma</td>
+                            <td class="ui-table__muted">25 Mar 2026</td>
+                            <td><span class="ui-badge ui-badge--solid">Arguments</span></td>
+                          </tr>
+                          <tr>
+                            <td>
+                              <div class="ui-table__main">Arb.P. 89/2026</div>
+                              <div class="ui-table__sub">Apex Infrastructure vs. NHAI</div>
+                            </td>
+                            <td>Apex Infrastructure Pvt. Ltd.</td>
+                            <td class="ui-table__muted">27 Mar 2026</td>
+                            <td><span class="ui-badge">Evidence</span></td>
+                          </tr>
+                          <tr>
+                            <td>
+                              <div class="ui-table__main">SLP (Crl.) 412/2025</div>
+                              <div class="ui-table__sub">Mehta &amp; Associates vs. Union of India</div>
+                            </td>
+                            <td>Mehta &amp; Associates</td>
+                            <td class="ui-table__muted">26 Mar 2026</td>
+                            <td><span class="ui-badge">Orders Reserved</span></td>
+                          </tr>
+                          <tr>
+                            <td>
+                              <div class="ui-table__main">CS (COMM) 204/2026</div>
+                              <div class="ui-table__sub">Bharat FinTech vs. Zenith Systems</div>
+                            </td>
+                            <td>Bharat FinTech Ltd.</td>
+                            <td class="ui-table__muted">02 Apr 2026</td>
+                            <td><span class="ui-badge">Notice Issued</span></td>
+                          </tr>
+                          <tr>
+                            <td>
+                              <div class="ui-table__main">O.S. 55/2026</div>
+                              <div class="ui-table__sub">Rao Holdings vs. Metro Estates</div>
+                            </td>
+                            <td>Rao Holdings</td>
+                            <td class="ui-table__muted">04 Apr 2026</td>
+                            <td><span class="ui-badge ui-badge--solid">Arguments</span></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+
+                  <div class="ui-panel">
+                    <div class="ui-panel__header">
+                      <h3 class="ui-panel__title">Upcoming Hearings</h3>
+                      <span class="ui-panel__action">Cause list</span>
+                    </div>
+                    <div class="ui-list">
+                      <div class="hearing-item">
+                        <div class="hearing-item__top">
+                          <span class="hearing-item__date">25 Mar 2026 · 10:30 AM</span>
+                          <span class="ui-badge ui-badge--solid ui-badge--xs">Tomorrow</span>
+                        </div>
+                        <div class="hearing-item__title">Writ Petition (C) 142/2026</div>
+                        <div class="hearing-item__court">
+                          <span class="material-symbols-outlined" aria-hidden="true">account_balance</span>
+                          <span>High Court of Delhi - Court No. 4</span>
+                        </div>
+                      </div>
+                      <div class="hearing-item">
+                        <div class="hearing-item__top">
+                          <span class="hearing-item__date">26 Mar 2026 · 11:15 AM</span>
+                          <span class="ui-badge ui-badge--xs">Item #14</span>
+                        </div>
+                        <div class="hearing-item__title">SLP (Crl.) 412/2025</div>
+                        <div class="hearing-item__court">
+                          <span class="material-symbols-outlined" aria-hidden="true">account_balance</span>
+                          <span>Supreme Court of India - Court No. 2</span>
+                        </div>
+                      </div>
+                      <div class="hearing-item">
+                        <div class="hearing-item__top">
+                          <span class="hearing-item__date">27 Mar 2026 · 02:00 PM</span>
+                          <span class="ui-badge ui-badge--xs">Item #08</span>
+                        </div>
+                        <div class="hearing-item__title">Arb.P. 89/2026</div>
+                        <div class="hearing-item__court">
+                          <span class="material-symbols-outlined" aria-hidden="true">account_balance</span>
+                          <span>NCLT Mumbai Bench - Court III</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Recent Documents + AI Workforce Activity -->
+                <div class="dash-grid-secondary">
+                  <div class="ui-panel">
+                    <div class="ui-panel__header">
+                      <h3 class="ui-panel__title">Recent Documents</h3>
+                      <span class="ui-panel__action">All files</span>
+                    </div>
+                    <div class="ui-list">
+                      <div class="doc-row">
+                        <div class="doc-row__info">
+                          <span class="material-symbols-outlined" aria-hidden="true">description</span>
+                          <div class="min-w-0">
+                            <div class="doc-row__name">Counter_Affidavit_WP_142_2026.pdf</div>
+                            <div class="doc-row__meta">Edited 2 hours ago · 4.2 MB</div>
+                          </div>
+                        </div>
+                        <span class="material-symbols-outlined doc-row__ext" aria-hidden="true">open_in_new</span>
+                      </div>
+                      <div class="doc-row">
+                        <div class="doc-row__info">
+                          <span class="material-symbols-outlined" aria-hidden="true">edit_document</span>
+                          <div class="min-w-0">
+                            <div class="doc-row__name">Arbitration_Award_Draft_v3.docx</div>
+                            <div class="doc-row__meta">Edited 5 hours ago · 1.8 MB</div>
+                          </div>
+                        </div>
+                        <span class="material-symbols-outlined doc-row__ext" aria-hidden="true">open_in_new</span>
+                      </div>
+                      <div class="doc-row">
+                        <div class="doc-row__info">
+                          <span class="material-symbols-outlined" aria-hidden="true">description</span>
+                          <div class="min-w-0">
+                            <div class="doc-row__name">Vakalatnama_Apex_Infra.pdf</div>
+                            <div class="doc-row__meta">Viewed yesterday · 640 KB</div>
+                          </div>
+                        </div>
+                        <span class="material-symbols-outlined doc-row__ext" aria-hidden="true">open_in_new</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="ui-panel">
+                    <div class="ui-panel__header">
+                      <h3 class="ui-panel__title">AI Workforce Activity</h3>
+                      <span class="ui-panel__action">3 Active Agents</span>
+                    </div>
+                    <div class="ui-list">
+                      <div class="activity-row">
+                        <div class="activity-row__left">
+                          <span class="material-symbols-outlined" aria-hidden="true">smart_toy</span>
+                          <div>
+                            <div class="activity-row__title">AI Clerk organized documents for Case #2026/142.</div>
+                            <div class="activity-row__meta">12 mins ago · Indexed 18 annexures</div>
+                          </div>
+                        </div>
+                        <span class="ui-badge">Completed</span>
+                      </div>
+                      <div class="activity-row">
+                        <div class="activity-row__left">
+                          <span class="material-symbols-outlined" aria-hidden="true">manage_search</span>
+                          <div>
+                            <div class="activity-row__title">Research Agent found relevant judgments.</div>
+                            <div class="activity-row__meta">45 mins ago · Supreme Court precedents</div>
+                          </div>
+                        </div>
+                        <span class="ui-badge">3 Citations</span>
+                      </div>
+                      <div class="activity-row">
+                        <div class="activity-row__left">
+                          <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>
+                          <div>
+                            <div class="activity-row__title">Drafting Agent prepared a draft for review.</div>
+                            <div class="activity-row__meta">2 hours ago · Rejoinder Affidavit</div>
+                          </div>
+                        </div>
+                        <span class="ui-badge ui-badge--solid">Needs Review</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 — THE AI WORKFORCE -->
+    <section id="workforce" class="section workforce">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">The AI Workforce</span>
+          <h2 class="section-title">One platform. A specialized workforce.</h2>
+          <p class="section-lead">Five coordinated modules working across your entire docket—not a generic chat window.</p>
+        </div>
+
+        <div class="workforce-stack">
+          <!-- 1. Nerissa — Your AI command centre -->
+          <article class="capability" id="cap-command">
+            <div class="capability__header">
+              <div class="capability__meta">
+                <span class="capability__index">01</span>
+                <h3 class="capability__title">Nerissa — Your AI command centre.</h3>
+              </div>
+              <p class="capability__desc">Monitor every active matter, cause list item, and agent handoff from a single chamber overview.</p>
+            </div>
+
+            <div class="app-frame app-frame--compact">
+              <div class="command-grid">
+                <div class="ui-panel">
+                  <div class="ui-panel__header">
+                    <span class="ui-panel__title">Coordinated Agent Queue</span>
+                    <span class="ui-badge ui-badge--solid ui-badge--xs">3 Agents Active</span>
+                  </div>
+                  <div class="ui-list">
+                    <div class="activity-row">
+                      <div class="activity-row__left">
+                        <span class="material-symbols-outlined" aria-hidden="true">smart_toy</span>
+                        <div>
+                          <div class="activity-row__title">AI Clerk · WP (C) 142/2026</div>
+                          <div class="activity-row__meta">Indexed 28 filings · 0 dead cross-references</div>
+                        </div>
+                      </div>
+                      <span class="ui-badge">Bench-Ready</span>
+                    </div>
+                    <div class="activity-row">
+                      <div class="activity-row__left">
+                        <span class="material-symbols-outlined" aria-hidden="true">manage_search</span>
+                        <div>
+                          <div class="activity-row__title">Research Agent · Natural Justice</div>
+                          <div class="activity-row__meta">Pinned 2 SC/HC authorities to Research Summary</div>
+                        </div>
+                      </div>
+                      <span class="ui-badge">3 Citations</span>
+                    </div>
+                    <div class="activity-row">
+                      <div class="activity-row__left">
+                        <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>
+                        <div>
+                          <div class="activity-row__title">Drafting Agent · Counter Affidavit v3</div>
+                          <div class="activity-row__meta">2 suggested improvements awaiting advocate review</div>
+                        </div>
+                      </div>
+                      <span class="ui-badge ui-badge--solid">Needs Review</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="ui-panel">
+                  <div class="ui-panel__header">
+                    <span class="ui-panel__title">Chamber Cause List</span>
+                    <span class="ui-panel__action">Next 72 hours</span>
+                  </div>
+                  <div class="ui-list">
+                    <div class="hearing-item">
+                      <div class="hearing-item__top">
+                        <span class="hearing-item__date">25 Mar · 10:30 AM</span>
+                        <span class="ui-badge ui-badge--solid ui-badge--xs">Tomorrow</span>
+                      </div>
+                      <div class="hearing-item__title">Writ Petition (C) 142/2026</div>
+                      <div class="hearing-item__court">
+                        <span class="material-symbols-outlined" aria-hidden="true">account_balance</span>
+                        <span>High Court of Delhi · Court No. 4</span>
+                      </div>
+                    </div>
+                    <div class="hearing-item">
+                      <div class="hearing-item__top">
+                        <span class="hearing-item__date">26 Mar · 11:15 AM</span>
+                        <span class="ui-badge ui-badge--xs">Item #14</span>
+                      </div>
+                      <div class="hearing-item__title">SLP (Crl.) 412/2025</div>
+                      <div class="hearing-item__court">
+                        <span class="material-symbols-outlined" aria-hidden="true">account_balance</span>
+                        <span>Supreme Court of India · Court No. 2</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. AI Clerk — Cases. Organized. (AI_Clerk Stitch Export) -->
+          <article class="capability" id="cap-clerk">
+            <div class="capability__header">
+              <div class="capability__meta">
+                <span class="capability__index">02</span>
+                <h3 class="capability__title">AI Clerk — Cases. Organized.</h3>
+              </div>
+              <p class="capability__desc">Automatically classifies pleadings, court orders, and annexures into a bench-ready digital paperbook.</p>
+            </div>
+
+            <div class="app-frame">
+              <div class="clerk-shell">
+                <!-- Matter Sub-Header -->
+                <div class="sub-bar">
+                  <div class="sub-bar__left">
+                    <span class="sub-bar__crumb">My Cases</span>
+                    <span class="material-symbols-outlined sub-bar__sep" aria-hidden="true">chevron_right</span>
+                    <span class="sub-bar__title">Writ Petition (C) 142/2026 — Sharma vs. State of Maharashtra</span>
+                    <span class="status-pill"><span class="status-dot"></span>Hearing Pending · Active</span>
+                  </div>
+                  <div class="sub-bar__actions">
+                    <span class="ui-btn ui-btn--outline ui-btn--xs">Upload Document</span>
+                    <span class="ui-btn ui-btn--outline ui-btn--xs">Auto-Index File</span>
+                    <span class="ui-btn ui-btn--solid ui-btn--xs">Export Case Bundle</span>
+                  </div>
+                </div>
+
+                <!-- Matter Context Strip -->
+                <div class="clerk-meta-grid">
+                  <div class="meta-tile">
+                    <div class="meta-tile__top">
+                      <span>Petitioner / Client</span>
+                      <span class="material-symbols-outlined" aria-hidden="true">person</span>
+                    </div>
+                    <div class="meta-tile__val">Rajeshwar Kulkarni</div>
+                    <div class="meta-tile__sub">Jt. Secy, Dept of Urban Dev</div>
+                  </div>
+                  <div class="meta-tile">
+                    <div class="meta-tile__top">
+                      <span>Next Listing</span>
+                      <span class="material-symbols-outlined" aria-hidden="true">event</span>
+                    </div>
+                    <div class="meta-tile__val">Tomorrow, 25 Mar 2026</div>
+                    <div class="meta-tile__sub">Item No. 12 · Court No. 4</div>
+                  </div>
+                  <div class="meta-tile">
+                    <div class="meta-tile__top">
+                      <span>Court / Bench</span>
+                      <span class="material-symbols-outlined" aria-hidden="true">account_balance</span>
+                    </div>
+                    <div class="meta-tile__val">High Court of Delhi</div>
+                    <div class="meta-tile__sub">Hon'ble Division Bench</div>
+                  </div>
+                  <div class="meta-tile">
+                    <div class="meta-tile__top">
+                      <span>Docket Status</span>
+                      <span class="mono-tag">DLHC01-004291-2026</span>
+                    </div>
+                    <div class="meta-tile__val"><span class="ui-badge ui-badge--solid ui-badge--xs">Bench-Ready</span> 28 Files / 114 Pages</div>
+                    <div class="meta-tile__sub">42 Cross-Statutory Notes</div>
+                  </div>
+                </div>
+
+                <!-- Repository + AI Clerk Assistant -->
+                <div class="clerk-workspace">
+                  <div class="clerk-repo">
+                    <div class="clerk-tabs" role="tablist" aria-label="Document categories">
+                      <button type="button" role="tab" aria-selected="true" class="clerk-tab is-active" data-clerk-tab="all">All Documents (28)</button>
+                      <button type="button" role="tab" aria-selected="false" class="clerk-tab" data-clerk-tab="pleadings">Pleadings (6)</button>
+                      <button type="button" role="tab" aria-selected="false" class="clerk-tab" data-clerk-tab="orders">Orders (4)</button>
+                      <button type="button" role="tab" aria-selected="false" class="clerk-tab" data-clerk-tab="evidence">Evidence (11)</button>
+                    </div>
+
+                    <div class="ui-panel" data-clerk-section="pleadings">
+                      <div class="ui-panel__header ui-panel__header--muted">
+                        <span class="ui-panel__title">Pleadings <span class="ui-panel__count">(3 items)</span></span>
+                        <span class="ui-panel__action">Main Paperbook Vol. I</span>
+                      </div>
+                      <div class="ui-list">
+                        <div class="clerk-file-row">
+                          <div class="min-w-0">
+                            <div class="clerk-file-row__name">
+                              <span>Writ_Petition_Original_WP_142_2026.pdf</span>
+                              <span class="mono-pill">Ver 1.0</span>
+                              <span class="mono-pill">OCR Indexed</span>
+                            </div>
+                            <div class="clerk-file-row__meta">42 pages · Filed: 12 Jan 2026 · Ref: Para 1–118</div>
+                          </div>
+                          <div class="clerk-file-row__btns">
+                            <span class="ui-btn ui-btn--outline ui-btn--xs">View</span>
+                            <span class="ui-btn ui-btn--outline ui-btn--xs">Citations (14)</span>
+                          </div>
+                        </div>
+                        <div class="clerk-file-row">
+                          <div class="min-w-0">
+                            <div class="clerk-file-row__name">
+                              <span>Counter_Affidavit_Resp_1_Final.pdf</span>
+                              <span class="mono-pill">Ver 3.2</span>
+                              <span class="ui-badge ui-badge--solid ui-badge--xs">Digitally Signed</span>
+                            </div>
+                            <div class="clerk-file-row__meta">18 pages · Filed: 18 Feb 2026 · Respondent Dept.</div>
+                          </div>
+                          <div class="clerk-file-row__btns">
+                            <span class="ui-btn ui-btn--outline ui-btn--xs">View</span>
+                            <span class="ui-btn ui-btn--outline ui-btn--xs">Citations (6)</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="ui-panel" data-clerk-section="orders">
+                      <div class="ui-panel__header ui-panel__header--muted">
+                        <span class="ui-panel__title">Orders &amp; Record of Proceedings <span class="ui-panel__count">(2 items)</span></span>
+                        <span class="ui-panel__action">Judicial Directives</span>
+                      </div>
+                      <div class="ui-list">
+                        <div class="clerk-file-row">
+                          <div class="min-w-0">
+                            <div class="clerk-file-row__name">
+                              <span>Order_Notice_Issuance_18_Jan_2026.pdf</span>
+                              <span class="mono-pill">Court Order</span>
+                              <span class="mono-pill">Notice Returnable: 04 Feb 2026</span>
+                            </div>
+                            <div class="clerk-file-row__meta">3 pages · Coram: Hon'ble Division Bench · Compliance: Complete</div>
+                          </div>
+                          <div class="clerk-file-row__btns">
+                            <span class="ui-btn ui-btn--outline ui-btn--xs">View Order</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="ui-panel" data-clerk-section="evidence">
+                      <div class="ui-panel__header ui-panel__header--muted">
+                        <span class="ui-panel__title">Evidence &amp; Annexures <span class="ui-panel__count">(3 items shown of 11)</span></span>
+                        <span class="ui-panel__action">View All (11)</span>
+                      </div>
+                      <div class="ui-list">
+                        <div class="clerk-file-row">
+                          <div class="min-w-0">
+                            <div class="clerk-file-row__name">
+                              <span>Annexure_A1_Impugned_Notice_14_11_2025.pdf</span>
+                              <span class="mono-pill">Verified Timestamp</span>
+                            </div>
+                            <div class="clerk-file-row__meta">4 pages · Cited in Para 3 of WP · Municipal Notice #84/B</div>
+                          </div>
+                          <div class="clerk-file-row__btns">
+                            <span class="ui-btn ui-btn--outline ui-btn--xs">View</span>
+                          </div>
+                        </div>
+                        <div class="clerk-file-row">
+                          <div class="min-w-0">
+                            <div class="clerk-file-row__name">
+                              <span>Vakalatnama_Advocate_Record.pdf</span>
+                              <span class="ui-badge ui-badge--solid ui-badge--xs">Executed &amp; Stamped</span>
+                            </div>
+                            <div class="clerk-file-row__meta">2 pages · Welfare Stamp Affixed · Court Fee Paid</div>
+                          </div>
+                          <div class="clerk-file-row__btns">
+                            <span class="ui-btn ui-btn--outline ui-btn--xs">View</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- AI Clerk Assistant Panel -->
+                  <aside class="ui-panel clerk-assistant" aria-label="AI Clerk Assistant">
+                    <div class="ui-panel__header ui-panel__header--muted">
+                      <span class="ui-panel__title">AI Clerk Assistant</span>
+                      <div class="flex-row-gap">
+                        <span class="mono-pill"><span class="status-dot"></span>Syncing</span>
+                        <span class="mono-pill">v2.4</span>
+                      </div>
+                    </div>
+                    <div class="assistant-section">
+                      <div class="assistant-section__head">
+                        <span>1. Docket Health &amp; Integrity</span>
+                        <strong>100% Ready</strong>
+                      </div>
+                      <div class="health-grid">
+                        <div class="health-tile">
+                          <span class="health-tile__label">Index Integrity</span>
+                          <strong class="health-tile__val">28 / 28</strong>
+                          <span class="health-tile__sub">Full OCR Coverage</span>
+                        </div>
+                        <div class="health-tile">
+                          <span class="health-tile__label">Cross Citations</span>
+                          <strong class="health-tile__val">42 Valid</strong>
+                          <span class="health-tile__sub">0 Dead References</span>
+                        </div>
+                        <div class="health-tile">
+                          <span class="health-tile__label">Annexure Audit</span>
+                          <strong class="health-tile__val">0 Missing</strong>
+                          <span class="health-tile__sub">All A1–A11 Verified</span>
+                        </div>
+                        <div class="health-tile">
+                          <span class="health-tile__label">Bundle Status</span>
+                          <strong class="health-tile__val">Bench-Ready</strong>
+                          <span class="health-tile__sub">Item 12 Ready</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="assistant-section">
+                      <div class="assistant-section__head">
+                        <span>2. Recent Clerk Activity</span>
+                        <span class="mono-tag">Live</span>
+                      </div>
+                      <div class="mini-card">
+                        <div class="mini-card__top">
+                          <strong>Auto-Indexed Annexures</strong>
+                          <span class="mono-tag">09:42 AM</span>
+                        </div>
+                        <p>Indexed 4 new annexures with verified stamp dates into Section 3.</p>
+                      </div>
+                      <div class="mini-card">
+                        <div class="mini-card__top">
+                          <strong>Extracted Mandates</strong>
+                          <span class="mono-tag">09:15 AM</span>
+                        </div>
+                        <p>Parsed Order dated 04 Feb 2026 — Section 80 CPC reply requirement flagged.</p>
+                      </div>
+                    </div>
+                    <div class="assistant-section assistant-section--muted">
+                      <div class="assistant-section__head">
+                        <span>3. Instruct AI Clerk</span>
+                        <span class="mono-tag">Docket: WP 142/2026</span>
+                      </div>
+                      <div class="clerk-prompt-box">Find all mentions of Section 48 MRTP Act across all filings...</div>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Drafting Agent — Your drafting, your style. (document_analysis Stitch Export) -->
+          <article class="capability" id="cap-drafting">
+            <div class="capability__header">
+              <div class="capability__meta">
+                <span class="capability__index">03</span>
+                <h3 class="capability__title">Drafting Agent — Your drafting, your style.</h3>
+              </div>
+              <p class="capability__desc">Drafts pleadings, affidavits, and legal submissions grounded in your case record and chamber style.</p>
+            </div>
+
+            <div class="app-frame">
+              <div class="draft-shell">
+                <div class="sub-bar">
+                  <div class="sub-bar__left">
+                    <span class="sub-bar__crumb">Drafts</span>
+                    <span class="material-symbols-outlined sub-bar__sep" aria-hidden="true">chevron_right</span>
+                    <span class="sub-bar__title">Writ Petition (C) 142/2026 — Sharma vs. State of Maharashtra</span>
+                    <span class="status-pill"><span class="status-dot"></span>Draft ready for review</span>
+                  </div>
+                  <div class="sub-bar__actions">
+                    <span class="ui-btn ui-btn--outline ui-btn--xs">Export DOCX</span>
+                    <span class="ui-btn ui-btn--outline ui-btn--xs">Version History</span>
+                    <span class="ui-btn ui-btn--solid ui-btn--xs">Finalize Draft</span>
+                  </div>
+                </div>
+
+                <div class="draft-workspace">
+                  <!-- Left Column: Matter & Outline -->
+                  <aside class="draft-left" aria-label="Matter outline">
+                    <div class="draft-left__block">
+                      <span class="assistant-label">Active Matter</span>
+                      <div class="draft-left__matter">WP (C) 142/2026</div>
+                      <div class="draft-left__court">High Court of Delhi</div>
+                    </div>
+                    <div class="draft-left__block">
+                      <span class="assistant-label">Case Documents (5)</span>
+                      <ul class="doc-nav-list">
+                        <li class="is-active">Draft_Counter_Affidavit_v3.docx</li>
+                        <li>Writ_Petition_Original.pdf</li>
+                        <li>Annexure_A1_Notice.pdf</li>
+                        <li>Annexure_A2_Order_2025.pdf</li>
+                      </ul>
+                    </div>
+                    <div class="draft-left__block">
+                      <span class="assistant-label">Section Outline</span>
+                      <ul class="outline-list">
+                        <li>1. Preliminary Objections</li>
+                        <li>2. Brief Facts</li>
+                        <li>3. Grounds</li>
+                        <li>4. Prayer</li>
+                      </ul>
+                    </div>
+                    <div class="draft-left__footer">
+                      <span>Word count</span>
+                      <strong>1,482 words</strong>
+                    </div>
+                  </aside>
+
+                  <!-- Center Column: Legal Paper Editor -->
+                  <div class="draft-center">
+                    <div class="draft-toolbar">
+                      <div class="draft-toolbar__left">
+                        <span class="toolbar-chip">Times New Roman</span>
+                        <span class="toolbar-chip">12 pt</span>
+                        <span class="toolbar-divider"></span>
+                        <span class="toolbar-btn"><strong>B</strong></span>
+                        <span class="toolbar-btn"><em>I</em></span>
+                        <span class="toolbar-btn"><u>U</u></span>
+                        <span class="toolbar-chip">Insert Citation</span>
+                      </div>
+                      <div class="draft-toolbar__right">
+                        <span>Track Changes</span>
+                        <span class="toggle-pill" aria-hidden="true"><span class="toggle-pill__knob"></span></span>
+                      </div>
+                    </div>
+
+                    <div class="legal-paper-wrap">
+                      <div class="legal-paper">
+                        <div class="legal-paper__court">
+                          <div>IN THE HIGH COURT OF DELHI AT NEW DELHI</div>
+                          <div class="legal-paper__jurisdiction">(EXTRAORDINARY CIVIL WRIT JURISDICTION)</div>
+                          <div class="legal-paper__wp">WRIT PETITION (CIVIL) NO. 142 OF 2026</div>
+                        </div>
+                        <div class="legal-paper__cause">
+                          <div class="legal-paper__matter">IN THE MATTER OF:</div>
+                          <div class="legal-paper__party">
+                            <span>R.K. Sharma</span>
+                            <em>... Petitioner</em>
+                          </div>
+                          <div class="legal-paper__vs">VERSUS</div>
+                          <div class="legal-paper__party">
+                            <span>State of Maharashtra &amp; Ors.</span>
+                            <em>... Respondents</em>
+                          </div>
+                        </div>
+                        <div class="legal-paper__heading">COUNTER AFFIDAVIT ON BEHALF OF RESPONDENT NO. 1</div>
+                        <div class="legal-paper__body">
+                          <p>I, Rajeshwar Kulkarni, aged about 48 years, presently posted as Joint Secretary, Department of Urban Development, Government of Maharashtra, do hereby solemnly affirm and state as under:</p>
+                          <p><strong>2. PRELIMINARY OBJECTIONS:</strong> That the present Writ Petition is not maintainable either in law or on facts and deserves to be dismissed <em>in limine</em>. The Petitioner has an efficacious, statutory, and alternate remedy available under Section 48 of the Maharashtra Regional and Town Planning Act, 1966.</p>
+                          <p id="draft-para-3"><strong>3. BRIEF FACTS:</strong> That Respondent No. 1 issued the impugned Show Cause Notice dated 14.11.2025 (Annexure A-1) strictly in accordance with the statutory mandate, affording the Petitioner thirty (30) days to submit a comprehensive reply.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Right Column: AI Drafting Assistant -->
+                  <aside class="draft-right" aria-label="AI Drafting Assistant">
+                    <div class="ui-panel__header">
+                      <span class="ui-panel__title">AI Drafting Assistant</span>
+                      <span class="mono-pill">v3</span>
+                    </div>
+                    <div class="assistant-section">
+                      <span class="assistant-label">1. Drafting Instructions</span>
+                      <div class="instruction-box">Draft preliminary objections citing Article 226 maintainability and alternate statutory remedy.</div>
+                    </div>
+                    <div class="assistant-section">
+                      <span class="assistant-label">2. Advocate Writing Preferences</span>
+                      <div class="pref-pills">
+                        <button type="button" class="pref-pill is-active" aria-pressed="true">Formal &amp; Concise</button>
+                        <button type="button" class="pref-pill is-active" aria-pressed="true">Cite SC Precedents</button>
+                        <button type="button" class="pref-pill" aria-pressed="false">Strict Statutory Tone</button>
+                      </div>
+                    </div>
+                    <div class="assistant-section">
+                      <span class="assistant-label">3. Reference Documents</span>
+                      <div class="ref-row">
+                        <span>Writ_Petition_Original.pdf</span>
+                        <span class="mono-pill">p. 4–12</span>
+                      </div>
+                      <div class="ref-row">
+                        <span>Maneka Gandhi v. UOI</span>
+                        <span class="mono-pill">(1978) 1 SCC 248</span>
+                      </div>
+                    </div>
+                    <div class="assistant-section">
+                      <div class="assistant-section__head">
+                        <span>4. Suggested Improvements</span>
+                        <span class="mono-tag" id="suggestionCount">2 pending</span>
+                      </div>
+                      <div class="suggestion-card" data-suggestion>
+                        <p>Strengthen Para 3 with Section 80 CPC notice compliance and statutory timeline.</p>
+                        <div class="suggestion-card__actions">
+                          <button type="button" class="ui-btn ui-btn--outline ui-btn--xs js-dismiss-suggestion">Dismiss</button>
+                          <button type="button" class="ui-btn ui-btn--solid ui-btn--xs js-apply-suggestion">Apply</button>
+                        </div>
+                      </div>
+                      <div class="suggestion-card" data-suggestion>
+                        <p>Verify annexure numbering on page 2 (Annexure A-1 vs. Annexure A-2).</p>
+                        <div class="suggestion-card__actions">
+                          <button type="button" class="ui-btn ui-btn--outline ui-btn--xs js-dismiss-suggestion">Dismiss</button>
+                          <button type="button" class="ui-btn ui-btn--solid ui-btn--xs js-apply-suggestion">Apply</button>
+                        </div>
+                      </div>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Research Agent — Research with citations. (Legal_Research Stitch Export) -->
+          <article class="capability" id="cap-research">
+            <div class="capability__header">
+              <div class="capability__meta">
+                <span class="capability__index">04</span>
+                <h3 class="capability__title">Research Agent — Research with citations.</h3>
+              </div>
+              <p class="capability__desc">Finds binding precedents across courts, isolates legal principles, and exports verified citations.</p>
+            </div>
+
+            <div class="app-frame">
+              <div class="research-shell">
+                <div class="research-search-bar">
+                  <div class="research-input-wrap">
+                    <span class="material-symbols-outlined" aria-hidden="true">search</span>
+                    <span class="research-query-text">Relevant judgments on principles of natural justice in administrative proceedings.</span>
+                  </div>
+                  <span class="ui-btn ui-btn--solid ui-btn--xs">Search</span>
+                </div>
+                <div class="research-meta-bar">
+                  <span>42 illustrative results · Sorted by Relevance · Illustrative Sample Data</span>
+                  <span>Sort: Relevance</span>
+                </div>
+
+                <div class="research-workspace">
+                  <!-- Filters -->
+                  <aside class="research-filters" aria-label="Research filters">
+                    <div class="research-filters__head">
+                      <strong>Filters</strong>
+                      <span>Reset filters</span>
+                    </div>
+                    <div class="filter-group">
+                      <span class="assistant-label">Court</span>
+                      <div class="filter-item is-checked"><span>Supreme Court of India</span><span>14</span></div>
+                      <div class="filter-item is-checked"><span>High Court of Delhi</span><span>12</span></div>
+                      <div class="filter-item is-checked"><span>High Court of Bombay</span><span>9</span></div>
+                      <div class="filter-item"><span>Central Admin. Tribunal</span><span>7</span></div>
+                    </div>
+                    <div class="filter-group">
+                      <span class="assistant-label">Jurisdiction</span>
+                      <div class="filter-item is-checked"><span>Constitutional / Writ</span><span>18</span></div>
+                      <div class="filter-item is-checked"><span>Administrative Law</span><span>24</span></div>
+                      <div class="filter-item"><span>Service &amp; Disciplinary</span><span>11</span></div>
+                    </div>
+                    <div class="filter-group">
+                      <span class="assistant-label">Legal Topic</span>
+                      <div class="filter-item is-checked"><span>Audi Alteram Partem</span><span>28</span></div>
+                      <div class="filter-item is-checked"><span>Reasoned Orders</span><span>19</span></div>
+                    </div>
+                  </aside>
+
+                  <!-- Judgment Results -->
+                  <div class="research-results">
+                    <div class="judgment-card">
+                      <div class="judgment-card__top">
+                        <div>
+                          <div class="judgment-card__title">R.K. Enterprises v. Union of India &amp; Ors. [Illustrative]</div>
+                          <div class="judgment-card__court">High Court of Delhi · 14 Mar 2024 · Justice A.K. Sharma, Justice R. Menon</div>
+                        </div>
+                        <span class="ui-badge ui-badge--solid ui-badge--xs">2024 SCC OnLine Del 1482</span>
+                      </div>
+                      <p class="judgment-card__quote">“Where an administrative authority exercises quasi-judicial powers affecting civil rights, adherence to <u>audi alteram partem</u> is not an empty formality. The impugned blacklisting order is vitiated for breach of <u>principles of natural justice</u>.”</p>
+                      <div class="judgment-card__actions">
+                        <span>View Full Judgment</span>
+                        <span>Add to Summary</span>
+                        <button type="button" class="copy-cite-btn" data-citation="2024 SCC OnLine Del 1482">Copy Citation</button>
+                      </div>
+                    </div>
+
+                    <div class="judgment-card">
+                      <div class="judgment-card__top">
+                        <div>
+                          <div class="judgment-card__title">State of Maharashtra v. Deshmukh Infra Pvt. Ltd. [Illustrative]</div>
+                          <div class="judgment-card__court">Supreme Court of India · 09 Nov 2023 · Justice D.Y. Rao, Justice S.K. Iyer</div>
+                        </div>
+                        <span class="ui-badge ui-badge--solid ui-badge--xs">(2023) 4 SCC 219</span>
+                      </div>
+                      <p class="judgment-card__quote">“A <u>speaking order</u> recording cogent reasons is the indispensable link between the materials on record and the administrative conclusion. Cryptic rejection without addressing pleaded grounds violates <u>Article 14</u>.”</p>
+                      <div class="judgment-card__actions">
+                        <span>View Full Judgment</span>
+                        <span>Add to Summary</span>
+                        <button type="button" class="copy-cite-btn" data-citation="(2023) 4 SCC 219">Copy Citation</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Research Summary -->
+                  <aside class="research-summary" aria-label="Research summary">
+                    <div class="ui-panel__header">
+                      <span class="ui-panel__title">Research Summary</span>
+                      <span class="ui-btn ui-btn--solid ui-btn--xs">Export Research</span>
+                    </div>
+                    <div class="summary-block">
+                      <span class="assistant-label">1. Key Legal Principles</span>
+                      <ul class="summary-list">
+                        <li><strong>Audi Alteram Partem:</strong> Administrative actions with civil consequences require prior notice and a meaningful hearing.</li>
+                        <li><strong>Speaking Orders:</strong> Authorities must record reasoned findings demonstrating application of mind.</li>
+                        <li><strong>Prejudice Test:</strong> Procedural infractions invalidate an order where demonstrable prejudice is established.</li>
+                      </ul>
+                    </div>
+                    <div class="summary-block">
+                      <span class="assistant-label">2. Relevant Authorities</span>
+                      <div class="authority-chip">
+                        <strong>R.K. Enterprises v. Union of India</strong>
+                        <span>2024 SCC OnLine Del 1482 (Illustrative)</span>
+                      </div>
+                      <div class="authority-chip">
+                        <strong>State of Maharashtra v. Deshmukh Infra</strong>
+                        <span>(2023) 4 SCC 219 (Illustrative)</span>
+                      </div>
+                    </div>
+                    <div class="summary-block">
+                      <span class="assistant-label">3. Source References</span>
+                      <div class="source-tags">
+                        <span class="mono-pill">Constitution of India, Art. 14</span>
+                        <span class="mono-pill">Art. 226</span>
+                        <span class="mono-pill">Admin. Tribunals Act, 1985</span>
+                      </div>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Document Intelligence — Understand every document. -->
+          <article class="capability" id="cap-intelligence">
+            <div class="capability__header">
+              <div class="capability__meta">
+                <span class="capability__index">05</span>
+                <h3 class="capability__title">Document Intelligence — Understand every document.</h3>
+              </div>
+              <p class="capability__desc">Extracts dates, statutory anchors, and factual contradictions from dense filings and scanned annexures.</p>
+            </div>
+
+            <div class="app-frame">
+              <div class="intel-shell">
+                <div class="sub-bar">
+                  <div class="sub-bar__left">
+                    <span class="sub-bar__crumb">Documents</span>
+                    <span class="material-symbols-outlined sub-bar__sep" aria-hidden="true">chevron_right</span>
+                    <span class="sub-bar__title">Annexure_A2_Site_Inspection_Report.pdf</span>
+                    <span class="mono-pill">22 Pages</span>
+                    <span class="mono-pill">OCR 98.4%</span>
+                  </div>
+                  <div class="sub-bar__actions">
+                    <span class="ui-btn ui-btn--outline ui-btn--xs">Compare with Petition</span>
+                    <span class="ui-btn ui-btn--solid ui-btn--xs">Send to Drafting Agent</span>
+                  </div>
+                </div>
+
+                <div class="intel-workspace">
+                  <!-- Document Excerpt Pane -->
+                  <div class="intel-doc-pane">
+                    <div class="intel-doc-pane__bar">
+                      <span>Page 4 of 22 · Field Surveyor Inspection Record</span>
+                      <span class="mono-pill">Verified Scan</span>
+                    </div>
+                    <div class="intel-doc-excerpt">
+                      <p class="intel-doc-ref">MUNICIPAL CORPORATION · WARD IV INSPECTION NOTE</p>
+                      <p>Inspection conducted on <mark class="intel-mark">11 November 2025</mark> at Plot No. 48-B, Industrial Estate. Prior written intimation was <mark class="intel-mark">not served on the recorded lessee</mark> due to urgent municipal directive.</p>
+                      <p>Proceedings initiated under <mark class="intel-mark">Section 48, MRTP Act, 1966</mark> pursuant to Show Cause Notice #84/B dated <mark class="intel-mark">14 November 2025</mark>, granting 30 days for statutory reply.</p>
+                    </div>
+                  </div>
+
+                  <!-- Extracted Intelligence Pane -->
+                  <aside class="intel-extract-pane" aria-label="Document Intelligence Extraction">
+                    <div class="intel-tabs" role="tablist" aria-label="Extraction views">
+                      <button type="button" role="tab" aria-selected="true" class="intel-tab is-active" data-intel-tab="summary">Summary &amp; Flags</button>
+                      <button type="button" role="tab" aria-selected="false" class="intel-tab" data-intel-tab="dates">Key Dates (3)</button>
+                      <button type="button" role="tab" aria-selected="false" class="intel-tab" data-intel-tab="statutes">Statutes (2)</button>
+                    </div>
+
+                    <div class="intel-panel is-active" data-intel-panel="summary">
+                      <div class="mini-card">
+                        <div class="mini-card__top">
+                          <strong>Contradiction Detected · Para 3 vs. Annexure A-2</strong>
+                          <span class="ui-badge ui-badge--solid ui-badge--xs">High Priority</span>
+                        </div>
+                        <p>Respondent claims prior hearing was afforded, but Page 4 confirms inspection occurred without prior written intimation to the lessee.</p>
+                      </div>
+                      <div class="mini-card">
+                        <div class="mini-card__top">
+                          <strong>Plain-Language Brief</strong>
+                          <span class="mono-tag">22 Pages → 3 Points</span>
+                        </div>
+                        <p>Surveyor inspection preceded Show Cause Notice #84/B by 3 days. Handwritten margin notes confirm no site representative was present.</p>
+                      </div>
+                    </div>
+
+                    <div class="intel-panel" data-intel-panel="dates" hidden>
+                      <div class="mini-card">
+                        <div class="mini-card__top"><strong>11 Nov 2025</strong><span class="mono-tag">Page 4</span></div>
+                        <p>Site inspection conducted without prior notice to lessee.</p>
+                      </div>
+                      <div class="mini-card">
+                        <div class="mini-card__top"><strong>14 Nov 2025</strong><span class="mono-tag">Page 4</span></div>
+                        <p>Show Cause Notice #84/B issued; 30-day statutory reply window.</p>
+                      </div>
+                      <div class="mini-card">
+                        <div class="mini-card__top"><strong>14 Dec 2025</strong><span class="mono-tag">Derived</span></div>
+                        <p>Statutory reply deadline under Section 48 MRTP Act.</p>
+                      </div>
+                    </div>
+
+                    <div class="intel-panel" data-intel-panel="statutes" hidden>
+                      <div class="mini-card">
+                        <div class="mini-card__top"><strong>Section 48, MRTP Act, 1966</strong><span class="mono-tag">Cited 3×</span></div>
+                        <p>Governs alternate statutory remedy and notice procedure.</p>
+                      </div>
+                      <div class="mini-card">
+                        <div class="mini-card__top"><strong>Section 80, CPC</strong><span class="mono-tag">Cross-Ref</span></div>
+                        <p>Flagged by AI Clerk against Order dated 04 Feb 2026.</p>
+                      </div>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 — HOW IT WORKS -->
+    <section id="workflow" class="section workflow">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Workflow</span>
+          <h2 class="section-title">From case to completion.</h2>
+          <p class="section-lead">Every agent operates on the same structured case record, passing context without manual copy-pasting.</p>
+        </div>
+
+        <ol class="workflow-grid">
+          <li class="workflow-step">
+            <div class="workflow-step__head">
+              <span class="workflow-step__num">01</span>
+              <span class="material-symbols-outlined" aria-hidden="true">upload_file</span>
+            </div>
+            <h3 class="workflow-step__title">Case Intake</h3>
+            <p class="workflow-step__desc">Upload petitions, court orders, handwritten notes, and scanned annexures into a single matter.</p>
+          </li>
+          <li class="workflow-step">
+            <div class="workflow-step__head">
+              <span class="workflow-step__num">02</span>
+              <span class="material-symbols-outlined" aria-hidden="true">folder_managed</span>
+            </div>
+            <h3 class="workflow-step__title">Organization</h3>
+            <p class="workflow-step__desc">AI Clerk runs OCR, classifies pleadings and evidence, verifies annexures, and builds the paperbook.</p>
+          </li>
+          <li class="workflow-step">
+            <div class="workflow-step__head">
+              <span class="workflow-step__num">03</span>
+              <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>
+            </div>
+            <h3 class="workflow-step__title">Research &amp; Drafting</h3>
+            <p class="workflow-step__desc">Research Agent surfaces binding authorities while Drafting Agent prepares filings in your chamber style.</p>
+          </li>
+          <li class="workflow-step">
+            <div class="workflow-step__head">
+              <span class="workflow-step__num">04</span>
+              <span class="material-symbols-outlined" aria-hidden="true">event_available</span>
+            </div>
+            <h3 class="workflow-step__title">Case Tracking</h3>
+            <p class="workflow-step__desc">Monitor upcoming hearings, compliance mandates, and pending filings from one command centre.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — FINAL CTA (Black Background) -->
+    <section id="waitlist" class="section waitlist">
+      <div class="container waitlist__inner">
+        <div class="waitlist__copy">
+          <span class="section-eyebrow section-eyebrow--dark">Early Access</span>
+          <h2 class="waitlist__title">Practice law. We'll handle the workflows.</h2>
+          <p class="waitlist__subtitle">Request early access for your chambers or legal practice.</p>
+        </div>
+
+        <form class="waitlist-form" id="waitlistForm" aria-labelledby="waitlist-form-heading" novalidate>
+          <h3 id="waitlist-form-heading" class="visually-hidden">Waitlist Registration</h3>
+
+          <div class="form-field">
+            <label for="fullName">Full name <span aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              autocomplete="name"
+              placeholder="Adv. A. Singhania"
+              required
+              minlength="2"
+              data-error="fullNameError"
+            />
+            <div id="fullNameError" class="field-error" hidden>
+              Please enter your full name (at least 2 characters).
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="emailAddress">Email address <span aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="emailAddress"
+              name="emailAddress"
+              autocomplete="email"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              placeholder="advocate@chambers.in"
+              required
+              data-error="emailError"
+            />
+            <div id="emailError" class="field-error" hidden>
+              Please enter a valid email address (for example, name@chambers.in).
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="professionalRole">Professional role <span aria-hidden="true">*</span></label>
+            <select
+              id="professionalRole"
+              name="professionalRole"
+              required
+              data-error="roleError"
+            >
+              <option value="">Select your role</option>
+              <option value="Advocate">Advocate</option>
+              <option value="Senior Counsel">Senior Counsel</option>
+              <option value="Law Firm Partner">Law Firm Partner</option>
+              <option value="Junior / Associate">Junior / Associate</option>
+              <option value="In-House Counsel">In-House Counsel</option>
+              <option value="Other Legal Professional">Other Legal Professional</option>
+            </select>
+            <div id="roleError" class="field-error" hidden>
+              Please select your professional role.
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--white btn--full" id="waitlistSubmitBtn">Get Early Access</button>
+
+          <div id="waitlistStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 5 — FOOTER -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="wordmark">Nerissa</span>
+        <span class="site-footer__tagline">An operating system built for advocates.</span>
+      </div>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <a href="#platform">Platform</a>
+        <a href="#workforce">Workforce</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#waitlist">Early Access</a>
+      </nav>
+      <p class="site-footer__copy">© 2026 Nerissa. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
